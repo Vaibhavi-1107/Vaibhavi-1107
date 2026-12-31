@@ -115,15 +115,16 @@ Completed a practical job simulation focused on data analytics and generative AI
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Vaibhavi-1107&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavi-1107&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="180" src="https://github-readme-stats.shion.dev/api?username=Vaibhavi-1107&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Vaibhavi-1107&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Vaibhavi-1107&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Vaibhavi-1107&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -136,10 +137,10 @@ Completed a practical job simulation focused on data analytics and generative AI
 
 ---
 
-## 🐍 Contribution Snake
+## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vaibhavi-1107/Vaibhavi-1107/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vaibhavi-1107&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" alt="GitHub Trophies"/>
 </p>
 
 ---
