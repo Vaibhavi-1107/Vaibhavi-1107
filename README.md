@@ -1,128 +1,160 @@
-# Hi, I'm Vaibhavi Kariya 👋
+# Hi there, I'm Vaibhavi Kariya 👋
 
-**AI & Data Science Enthusiast | B.Tech Computer Engineering @ CHARUSAT '28**
+### Computer Engineering Undergraduate | AI & Data Science Enthusiast
 
-Passionate about building intelligent systems using Machine Learning, Deep Learning and Generative AI. Experienced in developing AI-powered applications with Python, Flask and NLP. Currently deepening my knowledge in LLMs, RAG pipelines and advanced Data Science.
+I explore complex problems through research and turn ideas into practical, working systems. My interests span Artificial Intelligence, Machine Learning, Computer Vision, and backend development. I enjoy experimenting with technologies, contributing to projects, and learning through building.
 
-![Profile Views](https://komarev.com/ghpvc/?username=Vaibhavi-1107&color=00cfaa&style=flat-square&label=Profile+Views)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhavi-kariya/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://vaibhavi-kariya.vercel.app/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kariavaibhavi@gmail.com)
+**Always exploring, experimenting and building.**
+
+\<p align="left">
+&#x20; \<a href="[https://vaibhavi-kariya.vercel.app/](https://vaibhavi-kariya.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/vaibhavi-kariya/](https://www.linkedin.com/in/vaibhavi-kariya/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:kariavaibhavi\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🛠️ My Tech Stack
+## 💻 Tech Stack
 
-**Languages & AI / ML**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-**Backend & Web**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
-**Coding Platforms**
-
-![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=yellow)
-![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
+**Programming Languages**
 
 
 
+
+
+\
+
+
+**AI, Machine Learning & Data Science**
+
+
+
+
+
+
+
+\
+
+
+**Backend & Frontend Development**
+
+
+
+
+
+\
+
+
+**Databases, Tools & Cloud**
+
+
+
+
+
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+| Project                                                                  | Description                                                                               | Technologies                        |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ----------------------------------- |
+| [DataLens – Automated EDA Studio](https://eda-studioz.vercel.app/)       | Full-stack platform for dataset exploration, statistical analysis and anomaly detection.  | FastAPI, React, PyTorch, PostgreSQL |
+| [HGC-Net Explorer](https://hgc-net-explorer.vercel.app/)                 | Interactive exploration of graph-based deep learning for atypical mitosis classification. | CNN, GNN, Deep Learning             |
+| [AlgoMind](https://algomind-lac.vercel.app/)                             | Interactive platform for understanding data structures and algorithms.                    | Web Development                     |
+| [PaperPulse](https://github.com/Vaibhavi-1107/paperpulse-hyper-elements) | Research digest application for organising and presenting research content.               | React, TypeScript                   |
+
+---
+
+## 🔬 Research & Publications
+
+- **HGC-Net:** Graph-based deep learning for atypical mitosis classification in histopathology. Accepted and presented at ICST 2026.
+- **CMQ-Net:** Hybrid deep learning architecture for dermoscopic skin lesion classification. Under revision.
+- **QGAN-DINOv2:** Quantum-inspired augmentation and feature learning for brain tumour MRI classification. Submitted for publication.
+
+---
 
 ## 💼 Experience
 
-**AI & Backend Developer Intern — LaunchED Global** *(Dec 2025 – Feb 2026)*
-- Designed and developed an AI-powered study assistant using Python and Flask
-- Implemented ML models for quiz generation and topic clustering
-- Applied Deep Learning & NLP (NLTK) for text summarization and study tip generation
-- Conducted data preprocessing, model evaluation and result analysis
-- Delivered end-to-end AI web app with downloadable study schedules as capstone project
+**AI & Backend Developer Intern — LaunchED Global**
+*December 2025 – February 2026*
 
-**GenAI Powered Data Analytics — Virtual Intern — Tata Group (Forage)** *(Aug – Sep 2025)*
-- Completed GenAI-powered data analytics job simulation with practical tasks
-- Applied analytical thinking to real-world data challenges using AI tools
-- Explored how Gen AI augments traditional data workflows
+Worked on AI and backend development as part of an internship and mentorship programme.
+
+**GenAI-Powered Data Analytics — Tata Forage**
+*August 2025 – September 2025*
+
+Completed a practical job simulation focused on data analytics and generative AI.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Contributions
 
-- 🥇 **14th place out of 188 teams** — Tech Sprint Hackathon, CHARUSAT × GDG On Campus *(first open source contribution)*
-- 📊 **Data Analysis with Python** — IBM via Coursera
-- 🧮 **Algorithm Design: Mastering Computational Problem Solving** — BITS Pilani via Coursera
-- 🌱 **Green Skills & AI Foundation Course** — Edunet Foundation
-- 🏅 Participated in **WWT All India Women Only Hackathon**, **HackOut'25 (DA-IICT)**, **TATA Crucible Campus Quiz**
-
----
-
-## 🧩 Coding Profiles
- 
-<p align="left">
-  <a href="https://leetcode.com/VaibhaviKariya/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=yellow"/>
-  </a>
-  <a href="https://www.codechef.com/users/kariyav_7601" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-  <a href="https://www.kaggle.com/vaibhavikariya" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/kariavaibhavi" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-  </a>
-</p>
+- Presented research at **ICST 2026**.
+- Secured **14th place among 188 teams** at GDG CHARUSAT TechSprint.
+- Contributed to open-source projects through **GirlScript Summer of Code 2026**.
+- Participated in the **Agentic AI Workshop 2026** at IIT Delhi.
+- Continuously exploring open-source projects and collaborative development.
 
 ---
 
-## ⚡ GitHub Activity
+## 📊 GitHub Statistics
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Vaibhavi-1107&theme=dark&hide_border=true&background=03060f&ring=00cfaa&fire=ff6b2b&currStreakLabel=00cfaa)
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Vaibhavi-1107&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Vaibhavi-1107\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" alt="GitHub Stats"/>   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavi-1107&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavi-1107\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/> \</p>
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vaibhavi-1107&theme=github-dark&hide_border=true&color=00cfaa&line=00cfaa&point=ff6b2b)
-
----
-
-## 🐍 Contribution Snake
-
-![Snake animation](https://raw.githubusercontent.com/Vaibhavi-1107/Vaibhavi-1107/output/github-contribution-grid-snake-dark.svg)
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Vaibhavi-1107&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Vaibhavi-1107\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
 ---
 
-## 🤝 Connect With Me
+## 📈 Contribution Activity
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/vaibhavi-kariya/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://vaibhavi-kariya.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:kariavaibhavi@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Vaibhavi-1107&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Vaibhavi-1107\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Activity Graph"/> \</p>
+
+### 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Vaibhavi-1107/Vaibhavi-1107/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Vaibhavi-1107/Vaibhavi-1107/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+\</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vaibhavi-1107&color=00cfaa&style=flat-square&label=Profile+Views" />
-</p>
+## 🏅 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Vaibhavi-1107&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=Vaibhavi-1107\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" alt="GitHub Trophies"/>
+\</p>
+
+---
+
+## 🌱 Coding Profiles
+
+\<p align="left">
+&#x20; \<a href="[https://leetcode.com/VaibhaviKariya/](https://leetcode.com/VaibhaviKariya/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.codechef.com/users/kariyav_7601](https://www.codechef.com/users/kariyav_7601)">
+&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.kaggle.com/vaibhavikariya](https://www.kaggle.com/vaibhavikariya)">
+&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.hackerrank.com/profile/kariavaibhavi](https://www.hackerrank.com/profile/kariavaibhavi)">
+&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Vaibhavi-1107&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Vaibhavi-1107\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/> \</p>
+
+\<p align="center">   \<i>Always exploring, experimenting and building.\</i> \</p>
